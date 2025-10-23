@@ -1,0 +1,14 @@
+I need you to make an inference app using gradio. First take a look into the models folder, it
+contains a few of our training runs. In each folder, you will first find our statistics in
+training_stats.json,  there is another folder called "best". Inside is our model which has the
+highest validation F-1 Score. Inside you will find an onnx model, the epoch_info for how many
+epochs it trained. Aside from models, now look into dataset, you will find 22 classes which
+our models all trained on. In our inference app, there must be UI to select one class and
+select a random image from the dataset to make inference. The prediction must be displayed and
+the actual class must be displayed. Add an alternative control to use a custom image, we dont
+need to display the actual answer since there isnt, but we need to be able to use our own
+images. We also need a choice of models from the folder i mentioned at the start, always use
+the model located in best. Finally, using the statistics in the json file, add another tab to
+show the training statistics as a graph, we need to analyze and inspect values for train and
+validation loss, accuracy, F1, Precision, Recall, and the time for each epoch. You are
+encouraged to ask questions for clarification before beginning
